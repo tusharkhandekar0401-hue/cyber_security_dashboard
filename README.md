@@ -27,7 +27,7 @@ Power BI interactive dashboard showing cyber security attack trends worldwide.
 
 ## 👨‍💻 Author
 
-Gaurav Bhausaheb Kadam
+Tushar Namdev Khandekar
 B.Tech AIML Student
 Sanjivani University Kopargaon
 
